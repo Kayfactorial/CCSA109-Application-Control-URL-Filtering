@@ -21,7 +21,6 @@ CCSA109-Application-Control-URL-Filtering/
 ├── assignment/
 │   └── CCSA109_Theory_Assignment_Adio_Kabiru.docx
 ├── README.md
-└── .gitignore
 ```
 
 ## Assignment document
