@@ -26,7 +26,7 @@ CCSA109-Application-Control-URL-Filtering/
 
 ## Assignment document
 
-[Open the completed Word assignment](assignment/CCSA109_Theory_Assignment_Adio_Kabiru.docx)
+[Open the completed Word assignment](CCSA109_Theory_Assignment_Adio_Kabiru.docx)
 
 ## Notes
 
